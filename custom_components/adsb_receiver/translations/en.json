@@ -1,0 +1,100 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ADS-B Receiver",
+        "description": "Connect to an ADS-B receiver on your local network. Plane Finder, readsb, tar1090, dump1090 and PiAware are detected automatically.",
+        "data": {
+          "url": "Address"
+        },
+        "data_description": {
+          "url": "IP address, host name or the address of the receiver's map page, for example 192.168.1.50 or http://192.168.1.50/tar1090."
+        }
+      },
+      "reconfigure": {
+        "title": "Change address",
+        "data": {
+          "url": "Address"
+        },
+        "data_description": {
+          "url": "IP address, host name or the address of the receiver's map page, for example 192.168.1.50 or http://192.168.1.50/tar1090."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "No supported ADS-B receiver answered at this address."
+    },
+    "abort": {
+      "already_configured": "This receiver is already configured.",
+      "reconfigure_successful": "The address was updated.",
+      "wrong_device": "A different receiver answered at this address."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Settings",
+        "data": {
+          "radius": "Nearby radius",
+          "scan_interval": "Aircraft update interval",
+          "show_on_map": "Show nearby aircraft on the map"
+        },
+        "data_description": {
+          "radius": "Aircraft within this distance of the receiver count as nearby and trigger events.",
+          "show_on_map": "Creates a temporary geo_location entity for each nearby aircraft."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "aircraft": {
+        "name": "Aircraft"
+      },
+      "aircraft_positioned": {
+        "name": "Aircraft with position"
+      },
+      "aircraft_mlat": {
+        "name": "MLAT aircraft"
+      },
+      "aircraft_nearby": {
+        "name": "Nearby aircraft"
+      },
+      "nearest_aircraft": {
+        "name": "Nearest aircraft"
+      },
+      "nearest_distance": {
+        "name": "Nearest aircraft distance"
+      },
+      "farthest_distance": {
+        "name": "Farthest aircraft distance"
+      },
+      "message_rate": {
+        "name": "Message rate"
+      },
+      "started": {
+        "name": "Last start"
+      },
+      "uploaded": {
+        "name": "Data uploaded"
+      }
+    },
+    "binary_sensor": {
+      "emergency": {
+        "name": "Emergency"
+      },
+      "feed": {
+        "name": "Plane Finder feed"
+      },
+      "mlat": {
+        "name": "MLAT"
+      },
+      "gps_antenna": {
+        "name": "GPS antenna"
+      },
+      "gps_signal": {
+        "name": "GPS reception"
+      }
+    }
+  }
+}

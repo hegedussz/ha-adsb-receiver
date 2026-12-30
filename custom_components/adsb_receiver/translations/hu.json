@@ -1,0 +1,100 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ADS-B vevő",
+        "description": "Csatlakozás a helyi hálózaton lévő ADS-B vevőhöz. A Plane Finder, readsb, tar1090, dump1090 és PiAware vevőt automatikusan felismeri.",
+        "data": {
+          "url": "Cím"
+        },
+        "data_description": {
+          "url": "A vevő IP-címe, hosztneve vagy térképoldalának címe, például 192.168.1.50 vagy http://192.168.1.50/tar1090."
+        }
+      },
+      "reconfigure": {
+        "title": "Cím módosítása",
+        "data": {
+          "url": "Cím"
+        },
+        "data_description": {
+          "url": "A vevő IP-címe, hosztneve vagy térképoldalának címe, például 192.168.1.50 vagy http://192.168.1.50/tar1090."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Ezen a címen nem válaszolt támogatott ADS-B vevő."
+    },
+    "abort": {
+      "already_configured": "Ez a vevő már be van állítva.",
+      "reconfigure_successful": "A cím frissítve.",
+      "wrong_device": "Ezen a címen egy másik vevő válaszolt."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Beállítások",
+        "data": {
+          "radius": "Közelségi sugár",
+          "scan_interval": "Repülőgépek frissítési időköze",
+          "show_on_map": "Közeli repülőgépek megjelenítése a térképen"
+        },
+        "data_description": {
+          "radius": "A vevőtől ezen a távolságon belüli gépek számítanak közelinek, és eseményt váltanak ki.",
+          "show_on_map": "Minden közeli repülőgéphez ideiglenes geo_location entitást hoz létre."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "aircraft": {
+        "name": "Repülőgépek"
+      },
+      "aircraft_positioned": {
+        "name": "Pozícióval rendelkező gépek"
+      },
+      "aircraft_mlat": {
+        "name": "MLAT gépek"
+      },
+      "aircraft_nearby": {
+        "name": "Közeli repülőgépek"
+      },
+      "nearest_aircraft": {
+        "name": "Legközelebbi repülőgép"
+      },
+      "nearest_distance": {
+        "name": "Legközelebbi gép távolsága"
+      },
+      "farthest_distance": {
+        "name": "Legtávolabbi gép távolsága"
+      },
+      "message_rate": {
+        "name": "Üzenetsebesség"
+      },
+      "started": {
+        "name": "Utolsó indulás"
+      },
+      "uploaded": {
+        "name": "Feltöltött adat"
+      }
+    },
+    "binary_sensor": {
+      "emergency": {
+        "name": "Vészhelyzet"
+      },
+      "feed": {
+        "name": "Plane Finder feltöltés"
+      },
+      "mlat": {
+        "name": "MLAT"
+      },
+      "gps_antenna": {
+        "name": "GPS antenna"
+      },
+      "gps_signal": {
+        "name": "GPS vétel"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "entity": {
+    "sensor": {
+      "aircraft": { "default": "mdi:airplane" },
+      "aircraft_positioned": { "default": "mdi:airplane-marker" },
+      "aircraft_mlat": { "default": "mdi:map-marker-radius" },
+      "aircraft_nearby": { "default": "mdi:radar" },
+      "nearest_aircraft": { "default": "mdi:airplane-search" },
+      "message_rate": { "default": "mdi:broadcast" }
+    }
+  }
+}
